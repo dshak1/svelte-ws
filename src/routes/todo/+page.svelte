@@ -2,7 +2,7 @@
     import Button from "$lib/components/Button.svelte";
     import TextInput from "$lib/components/TextInput.svelte";
     import TodoItem from "$lib/components/TodoItem.svelte";
-    import { onTodoChange, setTodoItem } from "$lib/firebase";
+    // import { onTodoChange, setTodoItem } from "$lib/firebase";
     import type { Todo } from "$lib/types";
 
     // Some placeholder items, we can delete these once networking is done.
@@ -51,6 +51,11 @@
 
     <div class="hori">
         <!-- TODO make a textinput for todo title -->
+         <Button onclick={()=>{
+            alert("?")
+        }}>
+            My button
+        </Button>
 
         <!-- TODO make a button a add a new todoItem -->
     </div>

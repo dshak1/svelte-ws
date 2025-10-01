@@ -9,14 +9,28 @@
     // TODO
     // 1. accept the above props
     // 2. make value bindable
+let {value=$bindable(), placeholder, label, style}: Props = $props();
 </script>
+
+
 
 <div id="inputHolder" {style}>
     <!-- TODO make a label here -->
+    let todoTitle = $state("default");
+
+    
+
+
     <!-- TODO make a text input, remember to bind the value -->
 </div>
 
+
+
+
+
+
 <style>
+    
     input {
         border: var(--focus) 2px solid;
         border-radius: 5px;

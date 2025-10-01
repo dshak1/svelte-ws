@@ -8,14 +8,17 @@
         children: Snippet;
     }
 
-    // TODO
-    // write the missing code to:
-    // 1. accept props
-    // 2. Make a button
-    // 3. apply the props to the button
-    // 4. render the children Snippet.
-
+    let { disabled = false, style = "", onclick, children }: Props = $props();
 </script>
+
+<button 
+    class:disabled 
+    {style} 
+    {disabled} 
+    {onclick}
+>
+    {@render children()}
+</button>
 
 
 
@@ -45,3 +48,5 @@
         pointer-events: none;
     }
 </style>
+
+
